@@ -1,0 +1,18 @@
+{
+ "zoom": 17,
+ "grid": [
+  7,
+  5
+ ],
+ "x0": 71966,
+ "y0": 44884,
+ "pin_bati_pct": {
+  "x": 52.0,
+  "y": 68.25
+ },
+ "pin_kvitkova_pct": {
+  "x": 52.85,
+  "y": 49.66
+ },
+ "attribution": "\u00a9 OpenStreetMap p\u0159isp\u011bvatel\u00e9"
+}
